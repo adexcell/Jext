@@ -59,10 +59,9 @@ with jext and with the popular alternatives side by side.
 
 ## 🔧 No Chaos, Only Harness
 
-![Raise the Harness!](.github/docs/images/harness.jpeg)
-
-Jext is written by AI agents, and a human commands them. To keep an army of agents from turning into chaos, each of
-them works inside a harness: a set of rules and checks that cannot be bypassed.
+Jext is built through human-AI collaboration. Humans act as software architects—designing the system, setting boundaries, 
+and making every final decision—while AI agents operate as an engineering department executing the implementation. 
+To keep collaborative work from turning into chaos, every agent operates inside a strict harness:
 
 - **AGENTS.md** is one charter for every model: the package structure, the test format, the code style, how to write
   documentation.
@@ -79,19 +78,15 @@ them works inside a harness: a set of rules and checks that cannot be bypassed.
 
 An agent can make mistakes; the harness will not let a mistake reach a release.
 
-## ⚔ Agentic Development
+## ⚔ Collaborative Development
 
-![If you can't beat them, lead them!](.github/docs/images/agentic.jpeg)
+In Jext, humans and AI divide responsibilities clearly: humans design the architecture, define the problem, 
+and own the final sign-off, while AI agents handle routine coding, testing, and refactoring. Contributors are welcome 
+to work alongside their preferred AI tools using the same workflow:
 
-If you can't beat them, lead them.
-
-We do not compete with AI at typing code, we give it tasks. A human decides what to build and why, and the agents do
-the work. That is why in Jext agents are required for contributors too.
-
-1. Take an issue.
-2. Point your agent (Claude Code, Codex, Gemini CLI, Cursor) at [AGENTS.md](AGENTS.md).
-3. Let it work inside the same harness as we do: the same rules, standards, tests and budgets.
-4. Open a PR: the AI council reviews it, and a maintainer makes the decision.
+1. Pick an issue and review the architectural requirements.
+2. Point your agent (Claude Code, Codex, Gemini CLI, Cursor) to `AGENTS.md` to implement the solution within project rules and budgets.
+3. Review the generated code yourself and open a PR—the AI council runs an initial review, and a human maintainer makes the final decision.
 
 Want to propose a new module? Start with a Deep Research report (a real study with sources, not a chat) and attach it
 to the issue. We discuss the module's architecture together: people and agents. Whoever types the code, the result
